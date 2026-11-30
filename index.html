@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       CALL — AÇAÍ GOURMET NA GARRAFA
+       Landing page one-page · HTML + CSS + JS mínimo (sem build)
+
+       COMO EDITAR:
+       1. Troque TODOS os dados entre {{CHAVES}} pelos dados reais.
+       2. Troque cada bloco .media-ph pela foto indicada no rótulo.
+       3. Leia os comentários "EDITE" espalhados pelo arquivo.
+       Guia completo de placeholders no fim desta página (comentário).
+       ============================================================ -->
+
+  <title>Callera's — Açaí gourmet na garrafa</title>
+  <meta name="description" content="Açaí cremoso na garrafa, 100% natural, congelado e sem conservantes. Conheça os sabores da Callera's e peça pelo WhatsApp.">
+  <meta name="theme-color" content="#4B1D6F">
+
+  <!-- Open Graph / redes sociais — EDITE os placeholders -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Callera's">
+  <meta property="og:title" content="Callera's — Açaí gourmet na garrafa">
+  <meta property="og:description" content="Cremosidade de verdade na garrafa: 100% natural, congelado no ponto e sem conservantes. Peça pelo WhatsApp.">
+  <meta property="og:image" content="{{OG_IMAGEM}}">
+  <meta property="og:image:alt" content="Garrafa de açaí cremoso da Callera's com topping de banana">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Callera's — Açaí gourmet na garrafa">
+  <meta name="twitter:description" content="Açaí cremoso, natural e pronto no freezer. Peça pelo WhatsApp.">
+  <meta name="twitter:image" content="{{OG_IMAGEM}}">
+
+  <!-- Favicon provisório (SVG embutido, sem arquivo externo) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234B1D6F'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23FFF8F0' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
+
+  <!-- Fontes com fallback para fontes do sistema (funciona offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Ativa as animações apenas quando o JS está disponível -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Link de acessibilidade: primeiro item focável da página -->
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Sprite de ícones (SVG inline, sem requisições externas) -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24">
+      <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="17.4" cy="6.7" r="1.15" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="m3.8 7.2 8.2 5.6 8.2-5.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 7v5.3l3.4 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24">
+      <path d="M20 4C9 4 4 9 4 16a4 4 0 0 0 4 4c7 0 12-6 12-16Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M4 20c2.5-5 6-8.5 11-11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24">
+      <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M9 3.5 12 6l3-2.5M9 20.5 12 18l3 2.5M3.5 9 6 12l-2.5 3M20.5 9 18 12l2.5 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3 5 6v5c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="m8.8 12 2.1 2.1 4.4-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-image" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <circle cx="8.5" cy="9.5" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="m21 16-5-5L5 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-bottle" viewBox="0 0 24 24">
+      <path d="M10 2h4v3.2l1.4 2.3A5 5 0 0 1 16 10v9.5a2.5 2.5 0 0 1-2.5 2.5h-3A2.5 2.5 0 0 1 8 19.5V10a5 5 0 0 1 .6-2.5L10 5.2V2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M8 12h8" fill="none" stroke="currentColor" stroke-width="1.8"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M12 11v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="12" cy="7.8" r="1" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="i-logo" viewBox="0 0 32 32">
+      <path d="M16 4.5C11 10.2 7.5 13.8 7.5 18.1a8.5 8.5 0 0 0 17 0C24.5 13.8 21 10.2 16 4.5Z" fill="currentColor"/>
+      <path d="M16 12.2c-1.8 2.4-3.4 4.2-3.4 6.3a3.4 3.4 0 0 0 6.8 0c0-2.1-1.6-3.9-3.4-6.3Z" fill="#F2C14E"/>
+    </symbol>
+  </svg>
+
+  <!-- ============================================================
+       HEADER FIXO
+       EDITE: logo, links do menu e link de pedido.
+       O botão "Pedir agora" usa 5513974096876 (DDI + DDD + número).
+       ============================================================ -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+
+      <!-- LOGO (placeholder): troque o bloco .brand pelo SVG/PNG oficial -->
+      <a class="brand" href="#inicio" aria-label="Callera's açaí na garrafa — início">
+        <span class="brand__mark" aria-hidden="true">
+          <svg class="brand__icon" focusable="false"><use href="#i-logo"></use></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Callera's</span>
+          <span class="brand__tag">açaí na garrafa</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegação principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#produtos">Produtos</a></li>
+          <li><a class="site-nav__link" href="#como-consumir">Como consumir</a></li>
+          <li><a class="site-nav__link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="site-nav__link" href="#duvidas">Dúvidas</a></li>
+          <li><a class="site-nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- CTA do header — troque 5513974096876 e a mensagem -->
+        <a class="btn btn--accent header-cta" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido." aria-label="Pedir agora pelo WhatsApp">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+          <span class="header-cta__long">Pedir agora</span>
+          <span class="header-cta__short">Pedir</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu" data-nav-toggle>
+          <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============================================================
+         HERO
+         EDITE: título, subtítulo e textos dos botões.
+         IMAGEM: substitua o .media-ph por
+         <img src="garrafa.jpg" alt="..." width="900" height="1125" loading="eager">
+         ============================================================ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+
+        <div class="hero__content" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>Açaí gourmet na garrafa</p>
+
+          <h1 class="hero__title" id="hero-title">
+            Açaí cremoso,
+            <em>pronto quando você quiser.</em>
+          </h1>
+
+          <p class="hero__lead">
+            Cremosidade de verdade na garrafa: 100% natural, congelado no ponto e
+            sem conservantes. Do freezer para o seu copo, sem pressa e sem complicação.
+          </p>
+
+          <div class="hero__actions">
+            <!-- CTA principal — troque 5513974096876 -->
+            <a class="btn btn--whatsapp" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Quero%20pedir%20um%20a%C3%A7a%C3%AD.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              Pedir pelo WhatsApp
+            </a>
+            <a class="btn btn--ghost" href="#produtos">
+              Ver sabores
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+            </a>
+          </div>
+
+          <!-- Selos obrigatórios — mantenha os três -->
+          <ul class="seals" aria-label="Diferenciais do produto">
+            <li class="seal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-leaf"></use></svg>
+              100% natural
+            </li>
+            <li class="seal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-snow"></use></svg>
+              Congelado
+            </li>
+            <li class="seal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg>
+              Sem conservantes
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <span class="hero__ring" aria-hidden="true"></span>
+          <span class="hero__blob" aria-hidden="true"></span>
+
+          <div class="hero__frame">
+            <!-- SUBSTITUIR: foto de garrafa em close com topping (4:5) -->
+            <div class="media-ph ratio-4x5" role="img" aria-label="Substituir: foto de garrafa em close com topping">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: foto de garrafa em close com topping</span>
+            </div>
+          </div>
+
+          <div class="hero__note">
+            <span class="hero__note-icon" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-leaf"></use></svg>
+            </span>
+            <p><strong>Cremosidade de verdade</strong><br>do primeiro ao último gole.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BARRA DE DIFERENCIAIS — 4 cards com ícone
+         EDITE: títulos e textos curtos.
+         ============================================================ -->
+    <section class="benefits" aria-labelledby="benefits-title">
+      <h2 class="visually-hidden" id="benefits-title">Por que escolher a Callera's</h2>
+      <div class="container">
+        <ul class="benefits__grid">
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-leaf"></use></svg>
+            </span>
+            <h3 class="benefit__title">Natural de verdade</h3>
+            <p class="benefit__text">Ingredientes simples e sabor que fala por si.</p>
+          </li>
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-snow"></use></svg>
+            </span>
+            <h3 class="benefit__title">Congelado no ponto</h3>
+            <p class="benefit__text">A cremosidade chega intacta até a sua casa.</p>
+          </li>
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-shield"></use></svg>
+            </span>
+            <h3 class="benefit__title">Sem conservantes</h3>
+            <p class="benefit__text">Só o que precisa estar aí. Nada a mais.</p>
+          </li>
+          <li class="benefit" data-reveal>
+            <span class="benefit__icon" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-clock"></use></svg>
+            </span>
+            <h3 class="benefit__title">Praticidade real</h3>
+            <p class="benefit__text">Do freezer ao copo, no seu tempo.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SABORES / PRODUTOS — 4 cards
+         EDITE: nome, descrição sensorial, tamanhos e preços.
+         R$20,00 e R$25,00 aparecem em todos os cards.
+         IMAGENS: substitua cada .media-ph por foto 4:5 do sabor.
+         ============================================================ -->
+    <section class="section products" id="produtos" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Sabores</p>
+          <h2 class="section-title" id="products-title">Quatro jeitos de viver o açaí.</h2>
+          <p class="section-lead">
+            Receitas cremosas, preparadas em pequenos lotes. Escolha o sabor
+            e o tamanho da sua garrafa.
+          </p>
+        </div>
+
+        <div class="product-grid">
+
+          <!-- Sabor 1 -->
+          <article class="product-card" data-reveal>
+            <div class="media-ph ratio-4x5" role="img" aria-label="Substituir: foto do sabor Clássico">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: foto do sabor Clássico</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name">Clássico</h3>
+              <p class="product-card__desc">Açaí puro, denso e com final levemente amadeirado.</p>
+              <div class="product-card__sizes">
+                <div class="size-row">
+                  <span class="size-row__label">300 ml</span>
+                  <span class="size-row__price">R$20,00</span>
+                </div>
+                <div class="size-row">
+                  <span class="size-row__label">500 ml</span>
+                  <span class="size-row__price">R$25,00</span>
+                </div>
+              </div>
+              <!-- Troque 5513974096876; o texto pode ser personalizado por sabor -->
+              <a class="product-card__link" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Quero%20pedir%20o%20sabor%20Cl%C3%A1ssico.">
+                Pedir este sabor
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Sabor 2 -->
+          <article class="product-card" data-reveal>
+            <div class="media-ph ratio-4x5" role="img" aria-label="Substituir: foto do sabor Paçoca">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: foto do sabor Paçoca</span>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name">Paçoca</h3>
+              <p class="product-card__desc">Açaí cremoso com paçoca de amendoim: doce na medida e crocância a cada colherada.</p>
+              <div class="product-card__sizes">
+                <div class="size-row">
+                  <span class="size-row__label">300 ml</span>
+                  <span class="size-row__price">R$20,00</span>
+                </div>
+                <div class="size-row">
+                  <span class="size-row__label">500 ml</span>
+                  <span class="size-row__price">R$25,00</span>
+                </div>
+              </div>
+              <a class="product-card__link" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Quero%20pedir%20o%20sabor%20Pa%C3%A7oca.">
+                Pedir este sabor
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="products__note">
+          Valores por garrafa. Combos e entrega são confirmados no WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COMO CONSUMIR — 3 passos
+         EDITE: instruções e {{TEMPO_DESCONGELAMENTO}}.
+         ============================================================ -->
+    <section class="section section--soft how" id="como-consumir" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Como consumir</p>
+          <h2 class="section-title" id="how-title">Do freezer ao seu copo em três passos.</h2>
+          <p class="section-lead">
+            A gente deixou tudo pronto. Você só precisa escolher o topping.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <div class="step__top">
+              <span class="step__num" aria-hidden="true">01</span>
+              <span class="step__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-snow"></use></svg>
+              </span>
+            </div>
+            <h3 class="step__title">Retire do freezer</h3>
+            <p class="step__text">
+              Tire a garrafa do freezer e deixe descansar alguns minutos
+              antes de servir.
+            </p>
+          </li>
+
+          <li class="step" data-reveal>
+            <div class="step__top">
+              <span class="step__num" aria-hidden="true">02</span>
+              <span class="step__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-clock"></use></svg>
+              </span>
+            </div>
+            <h3 class="step__title">Espere descongelar</h3>
+            <p class="step__text">
+              Deixe na geladeira por <strong>{{TEMPO_DESCONGELAMENTO}}</strong> ou
+              até ficar cremoso. Mexa de vez em quando.
+            </p>
+          </li>
+
+          <li class="step" data-reveal>
+            <div class="step__top">
+              <span class="step__num" aria-hidden="true">03</span>
+              <span class="step__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-bottle"></use></svg>
+              </span>
+            </div>
+            <h3 class="step__title">Monte do seu jeito</h3>
+            <p class="step__text">
+              Sirva em copo gelado e adicione banana, granola, morango ou
+              o que você amar.
+            </p>
+          </li>
+        </ol>
+
+        <aside class="tip" data-reveal>
+          <span class="tip__icon" aria-hidden="true">
+            <svg class="icon" focusable="false"><use href="#i-info"></use></svg>
+          </span>
+          <p><strong>Dica:</strong> descongele devagar para manter a textura cremosa.
+          Depois de pronta, mantenha na geladeira e não recongele.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GALERIA — 6 fotos com proporções diferentes
+         IMAGENS: troque cada .media-ph por uma foto. Use
+         <img src="..." alt="..." width="..." height="..." loading="lazy" decoding="async">
+         ============================================================ -->
+    <section class="section gallery" id="galeria" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Galeria</p>
+          <h2 class="section-title" id="gallery-title">Um convite antes do primeiro gole.</h2>
+          <p class="section-lead">
+            Detalhes que mostram a cremosidade, o cuidado e a praticidade da garrafa.
+          </p>
+        </div>
+
+        <div class="gallery__grid">
+
+          <figure class="gallery__item gallery__item--lead" data-reveal>
+            <!-- SUBSTITUIR: foto de garrafa em close com topping (4:5) -->
+            <div class="media-ph ratio-4x5" role="img" aria-label="Substituir: foto de garrafa em close com topping">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: foto de garrafa em close com topping</span>
+            </div>
+            <figcaption class="gallery__caption">Close na garrafa com topping</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-reveal>
+            <!-- SUBSTITUIR: packshot dos sabores lado a lado (1:1) -->
+            <div class="media-ph ratio-1x1" role="img" aria-label="Substituir: packshot dos sabores lado a lado">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: packshot dos sabores lado a lado</span>
+            </div>
+            <figcaption class="gallery__caption">Os sabores lado a lado</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-reveal>
+            <!-- SUBSTITUIR: textura cremosa do açaí (1:1) -->
+            <div class="media-ph ratio-1x1" role="img" aria-label="Substituir: textura cremosa do açaí">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: textura cremosa do açaí</span>
+            </div>
+            <figcaption class="gallery__caption">Textura cremosa de perto</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-reveal>
+            <!-- SUBSTITUIR: pessoa segurando a garrafa (3:4) -->
+            <div class="media-ph ratio-3x4" role="img" aria-label="Substituir: pessoa segurando a garrafa">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: pessoa segurando a garrafa</span>
+            </div>
+            <figcaption class="gallery__caption">Na mão, no seu ritmo</figcaption>
+          </figure>
+
+          <figure class="gallery__item" data-reveal>
+            <!-- SUBSTITUIR: detalhe da garrafa com gotas de condensação (1:1) -->
+            <div class="media-ph ratio-1x1" role="img" aria-label="Substituir: detalhe da garrafa com gotas de condensação">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: detalhe da garrafa com gotas de condensação</span>
+            </div>
+            <figcaption class="gallery__caption">Gelada, do jeito certo</figcaption>
+          </figure>
+
+          <figure class="gallery__item gallery__item--wide" data-reveal>
+            <!-- SUBSTITUIR: ambiente de retirada/atendimento (16:9) -->
+            <div class="media-ph ratio-16x9" role="img" aria-label="Substituir: ambiente de retirada e atendimento">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: ambiente de retirada/atendimento</span>
+            </div>
+            <figcaption class="gallery__caption">Onde o açaí espera por você</figcaption>
+          </figure>
+
+          <!-- Convite para o Instagram: apoia o objetivo secundário da página.
+               Troque {{INSTAGRAM}} pelo @ real (sem arroba). -->
+          <aside class="gallery__cta" data-reveal>
+            <p class="gallery__cta-eyebrow">Bastidores</p>
+            <p class="gallery__cta-title">Tem mais açaí no Instagram.</p>
+            <a class="gallery__cta-link" href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener noreferrer">
+              Seguir @{{INSTAGRAM}}
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+            </a>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DEPOIMENTOS — 3 cards
+         ATENÇÃO: não invente depoimentos. Substitua os placeholders
+         {{DEPOIMENTO_1}}, {{NOME_1}}, {{CIDADE_1}},
+         {{NOTA_1}} (e _2, _3) por relatos reais e autorizados.
+         ============================================================ -->
+    <section class="section section--purple testimonials" id="depoimentos" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Depoimentos</p>
+          <h2 class="section-title" id="testimonials-title">Quem já fez do açaí um ritual.</h2>
+          <p class="section-lead">
+            Relatos de quem pede, prova e volta. Cada palavra abaixo é um
+            espaço reservado para um cliente real.
+          </p>
+        </div>
+
+        <div class="testimonial-grid">
+
+          <article class="testimonial" data-reveal>
+            <div class="testimonial__rating">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <span><strong>{{NOTA_1}}</strong> de 5</span>
+            </div>
+            <blockquote class="testimonial__quote">
+              “{{DEPOIMENTO_1}}”
+            </blockquote>
+            <div class="testimonial__author">
+              <!-- SUBSTITUIR: foto de cliente (1:1) -->
+              <div class="avatar media-ph" role="img" aria-label="Substituir: foto de cliente {{NOME_1}}">
+                <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+                <span class="media-ph__label">SUBSTITUIR: foto de cliente</span>
+              </div>
+              <div>
+                <p class="testimonial__name">{{NOME_1}}</p>
+                <p class="testimonial__city">{{CIDADE_1}}</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial" data-reveal>
+            <div class="testimonial__rating">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <span><strong>{{NOTA_2}}</strong> de 5</span>
+            </div>
+            <blockquote class="testimonial__quote">
+              “{{DEPOIMENTO_2}}”
+            </blockquote>
+            <div class="testimonial__author">
+              <!-- SUBSTITUIR: foto de cliente (1:1) -->
+              <div class="avatar media-ph" role="img" aria-label="Substituir: foto de cliente {{NOME_2}}">
+                <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+                <span class="media-ph__label">SUBSTITUIR: foto de cliente</span>
+              </div>
+              <div>
+                <p class="testimonial__name">{{NOME_2}}</p>
+                <p class="testimonial__city">{{CIDADE_2}}</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial" data-reveal>
+            <div class="testimonial__rating">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <span><strong>{{NOTA_3}}</strong> de 5</span>
+            </div>
+            <blockquote class="testimonial__quote">
+              “{{DEPOIMENTO_3}}”
+            </blockquote>
+            <div class="testimonial__author">
+              <!-- SUBSTITUIR: foto de cliente (1:1) -->
+              <div class="avatar media-ph" role="img" aria-label="Substituir: foto de cliente {{NOME_3}}">
+                <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-image"></use></svg>
+                <span class="media-ph__label">SUBSTITUIR: foto de cliente</span>
+              </div>
+              <div>
+                <p class="testimonial__name">{{NOME_3}}</p>
+                <p class="testimonial__city">{{CIDADE_3}}</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ — acordeão acessível (button + aria-expanded)
+         EDITE: perguntas e respostas.
+         Placeholders extras: {{AREA_ENTREGA}}, {{PRAZO_ENTREGA}},
+         {{FORMAS_PAGAMENTO}}.
+         ============================================================ -->
+    <section class="section faq" id="duvidas" aria-labelledby="faq-title">
+      <div class="container faq__layout">
+        <div class="faq__intro" data-reveal>
+          <p class="eyebrow">Dúvidas</p>
+          <h2 class="section-title" id="faq-title">Perguntas que chegam antes do pedido.</h2>
+          <p class="section-lead">
+            Se ficar qualquer dúvida, é só chamar no WhatsApp.
+            A gente responde de verdade.
+          </p>
+          <a class="btn btn--ghost" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20a%C3%A7a%C3%AD.">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+
+        <div class="faq__list" data-accordion>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" id="faq-trigger-1" aria-expanded="true" aria-controls="faq-panel-1">
+                Como faço meu pedido?
+                <span class="faq__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chevron"></use></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
+              <div class="faq__panel-inner">
+                <p>É pelo WhatsApp. Toque em qualquer botão de pedido, envie sua
+                mensagem com os sabores e tamanhos desejados e a gente confirma
+                a disponibilidade e o total.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" id="faq-trigger-2" aria-expanded="false" aria-controls="faq-panel-2">
+                Vocês entregam na minha região?
+                <span class="faq__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chevron"></use></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2" hidden>
+              <div class="faq__panel-inner">
+                <p>Atendemos {{AREA_ENTREGA}}. O prazo estimado é
+                {{PRAZO_ENTREGA}}, combinado no WhatsApp. Também é possível
+                retirar em {{ENDERECO}}.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" id="faq-trigger-3" aria-expanded="false" aria-controls="faq-panel-3">
+                Como conservo o açaí em casa?
+                <span class="faq__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chevron"></use></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3" hidden>
+              <div class="faq__panel-inner">
+                <p>Mantenha a garrafa no freezer até o momento de consumir.
+                Depois de descongelada, sirva e mantenha na geladeira. Não
+                recongele.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" id="faq-trigger-4" aria-expanded="false" aria-controls="faq-panel-4">
+                Qual é a validade?
+                <span class="faq__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chevron"></use></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4" hidden>
+              <div class="faq__panel-inner">
+                <p>A data de validade está impressa no rótulo de cada garrafa.
+                Siga essa data e as condições de conservação indicadas no
+                produto.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" id="faq-trigger-5" aria-expanded="false" aria-controls="faq-panel-5">
+                Quais sabores e tamanhos vocês têm?
+                <span class="faq__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chevron"></use></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5" hidden>
+              <div class="faq__panel-inner">
+                <p>São dois sabores: Clássico e Paçoca.
+                As garrafas vêm em 300 ml e 500 ml. A disponibilidade pode
+                variar, então confirme no WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <h3 class="faq__heading">
+              <button class="faq__trigger" type="button" id="faq-trigger-6" aria-expanded="false" aria-controls="faq-panel-6">
+                Quais são as formas de pagamento?
+                <span class="faq__icon" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-chevron"></use></svg>
+                </span>
+              </button>
+            </h3>
+            <div class="faq__panel" id="faq-panel-6" role="region" aria-labelledby="faq-trigger-6" hidden>
+              <div class="faq__panel-inner">
+                <p>{{FORMAS_PAGAMENTO}}. O combinado é confirmado junto com o
+                pedido no WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTATO / PEDIDO
+         EDITE: 5513974096876, {{INSTAGRAM}}, {{EMAIL}}, {{ENDERECO}},
+         {{HORARIO}} e o espaço do mapa.
+         MAPA: troque o .media-ph por um iframe do Google Maps (com
+         title="Mapa de atendimento" e loading="lazy").
+         ============================================================ -->
+    <section class="section contact" id="contato" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card" data-reveal>
+          <div class="contact-card__copy">
+            <p class="eyebrow eyebrow--light">Faça seu pedido</p>
+            <h2 class="contact-card__title" id="contact-title">
+              Seu próximo açaí começa com uma mensagem.
+            </h2>
+            <p class="contact-card__lead">
+              Chame no WhatsApp, conte quantas garrafas você quer e a gente
+              cuida do resto. Atendimento humano, sem robô.
+            </p>
+
+            <a class="btn btn--whatsapp btn--lg" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido.">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              Pedir pelo WhatsApp
+            </a>
+
+            <p class="contact-card__hint">
+              Ao chamar, envie a quantidade e os sabores que você quer.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <a class="contact-detail" href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-detail__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-instagram"></use></svg>
+              </span>
+              <span>
+                <span class="contact-detail__label">Instagram</span>
+                <span class="contact-detail__value">@{{INSTAGRAM}}</span>
+              </span>
+            </a>
+
+            <a class="contact-detail" href="mailto:{{EMAIL}}">
+              <span class="contact-detail__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-mail"></use></svg>
+              </span>
+              <span>
+                <span class="contact-detail__label">E-mail</span>
+                <span class="contact-detail__value">{{EMAIL}}</span>
+              </span>
+            </a>
+
+            <div class="contact-detail">
+              <span class="contact-detail__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-pin"></use></svg>
+              </span>
+              <span>
+                <span class="contact-detail__label">Endereço e retirada</span>
+                <span class="contact-detail__value">{{ENDERECO}}</span>
+              </span>
+            </div>
+
+            <div class="contact-detail">
+              <span class="contact-detail__icon" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-clock"></use></svg>
+              </span>
+              <span>
+                <span class="contact-detail__label">Horário de funcionamento</span>
+                <span class="contact-detail__value">{{HORARIO}}</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- SUBSTITUIR: espaço para mapa (16:9) -->
+          <div class="contact-map">
+            <div class="media-ph ratio-16x9" role="img" aria-label="Substituir: mapa da região de entrega e retirada">
+              <svg class="media-ph__icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>
+              <span class="media-ph__label">SUBSTITUIR: mapa da região de entrega e retirada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       EDITE: {{CNPJ}}, Callera's e links.
+       A política de privacidade abaixo é um texto-base: revise com
+       apoio jurídico antes de publicar.
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#inicio" aria-label="Callera's açaí na garrafa — voltar ao início">
+            <span class="brand__mark" aria-hidden="true">
+              <svg class="brand__icon" focusable="false"><use href="#i-logo"></use></svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">Callera's</span>
+              <span class="brand__tag">açaí na garrafa</span>
+            </span>
+          </a>
+          <p class="footer__tagline">
+            Açaí cremoso na garrafa, feito para o seu tempo.
+          </p>
+          <ul class="footer__social" aria-label="Redes sociais">
+            <li>
+              <a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Callera's">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/5513974096876" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Callera's">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:{{EMAIL}}" aria-label="Enviar e-mail para Callera's">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <nav class="footer__col" aria-label="Navegação do rodapé">
+          <h2 class="footer__heading">Navegue</h2>
+          <ul class="footer__links">
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#como-consumir">Como consumir</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#duvidas">Dúvidas</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__heading">Atendimento</h2>
+          <ul class="footer__links">
+            <li><a href="https://wa.me/5513974096876">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/{{INSTAGRAM}}/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+            <li><a href="#contato">{{HORARIO}}</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h2 class="footer__heading">Por aqui</h2>
+          <ul class="footer__links">
+            <li><a href="#contato">{{ENDERECO}}</a></li>
+            <li><a href="#produtos">300 ml e 500 ml</a></li>
+            <li><a href="#duvidas">Formas de pagamento</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Callera's. Todos os direitos reservados.</p>
+        <p>CNPJ {{CNPJ}}</p>
+
+        <!-- Política de privacidade em acordeão nativo (details/summary) -->
+        <details class="privacy">
+          <summary>Política de privacidade</summary>
+          <div class="privacy__body">
+            <p>Os dados que você compartilha pelo WhatsApp, Instagram ou e-mail
+            são usados apenas para responder ao seu pedido e organizar a entrega.
+            Esta página não possui formulários e não utiliza cookies de
+            rastreamento.</p>
+            <p>Para solicitar acesso, correção ou exclusão das suas informações,
+            escreva para <a href="mailto:{{EMAIL}}">{{EMAIL}}</a>.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5513974096876?text=Ol%C3%A1%21%20Quero%20fazer%20um%20pedido." aria-label="Pedir pelo WhatsApp">
+    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp"></use></svg>
+  </a>
+
+  <!-- ============================================================
+       GUIA DE PLACEHOLDERS
+       ------------------------------------------------------------
+       Callera's          Nome da marca, como deve aparecer.
+       5513974096876               Número completo com DDI + DDD, só dígitos.
+                                  Ex.: 5511999999999
+       {{INSTAGRAM}}              @ sem o arroba. Ex.: call.acai
+       {{EMAIL}}                  E-mail de atendimento.
+       {{ENDERECO}}               Endereço completo de retirada.
+       {{HORARIO}}                Dias e horários de funcionamento.
+       R$20,00            Preço da garrafa de 300 ml (com R$).
+       R$25,00            Preço da garrafa de 500 ml (com R$).
+       {{TEMPO_DESCONGELAMENTO}}  Tempo/instrução de descongelamento.
+       {{CNPJ}}                   CNPJ da empresa.
+       {{OG_IMAGEM}}              URL absoluta da imagem Open Graph 1200x630.
+       {{AREA_ENTREGA}}           Bairros/cidades atendidos.
+       {{PRAZO_ENTREGA}}          Prazo estimado de entrega.
+       {{FORMAS_PAGAMENTO}}       Meios de pagamento aceitos.
+       {{DEPOIMENTO_1..3}}        Texto real do depoimento (autorizado).
+       {{NOME_1..3}}      Nome real do cliente.
+       {{CIDADE_1..3}}    Cidade do cliente.
+       {{NOTA_1..3}}              Nota real (ex.: 5,0).
+       ------------------------------------------------------------
+       IMAGENS: todos os blocos .media-ph são placeholders. Troque por
+       <img src="foto.jpg" alt="descrição real" width="..." height="..."
+       loading="lazy" decoding="async"> mantendo o contêiner e a proporção.
+       A foto principal do hero pode usar loading="eager".
+       ============================================================ -->
+
+</body>
+</html>
